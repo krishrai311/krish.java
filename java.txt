@@ -1,0 +1,4 @@
+int main()
+{
+printf("i m krish");
+}
